@@ -22,13 +22,10 @@ ___
 # Setting up a Bone Index Armature
 In order to properly do this i suggest 3 tools for the job.
 ### Tools
-**F Model**
-
-**Visual Studio Code/Text editor of your choice**
-
-**Blender**
-
-**Unreal Engine** (Big reveal i know!)
+* **F Model**
+* **Visual Studio Code/Text editor of your choice**
+* **Blender**
+* **Unreal Engine** (Big reveal i know!)
 
 ## Procedure
 ### Create your BoneIndex text file
