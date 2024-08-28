@@ -50,7 +50,7 @@ So in order to force this index to be correct according to the bone index we exp
 
 This is the time consuming part, You need to now parent each bone to the the previous one in the chain just the way the bone index is saying.
 
-![Example of bone index recreated](/Assets/Version-Agnostic/ANIM-Bone_Index.png)
+![Example of bone index recreated](https://github.com/Dytser/Dyt-UE-Modding-Documents/blob/main/Assets/Version-Agnostic/ANIM-Bone_Index.PNG)
 
 While this is not a big problem for smaller skeletons (smaller than 100-150 bones).
 Some games has a single human skeleton where all the models have bones on which means these skeletons can easily balloon up to sizes 1000 bones big.
