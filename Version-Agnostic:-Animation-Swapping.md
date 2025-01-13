@@ -63,3 +63,8 @@ The main reason behind why i suggest this version is due to it letting you bulk 
 ### [UE to Rigify](https://github.com/EpicGamesExt/BlenderTools/wiki/UE-to-Rigify-Home)
 This plugin is lets you convert the UE rig to a rigify rig so its far easier to use for adjusting animations
 
+### [Animation Layers](https://blendermarket.com/products/animation-layers)
+Basically just a easier workflow to handle animations that are generally far superior to the NLA editor.
+
+### [Action Commander](https://blendermarket.com/products/action-commander?search_id=35784305)
+Lets you load all animations into a Sidebar in blender and automatically adjust the timeline length and loads the animations for the model you are previewing. Making animation work a lot easier.
