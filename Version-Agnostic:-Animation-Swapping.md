@@ -54,3 +54,12 @@ This is the time consuming part, You need to now parent each bone to the the pre
 
 While this is not a big problem for smaller skeletons (smaller than 100-150 bones).
 Some games has a single human skeleton where all the models have bones on which means these skeletons can easily balloon up to sizes 1000 bones big.
+
+## Optional useful tools
+### [PSK/PSA Importer for blender 3.6](https://github.com/Befzz/blender3d_import_psk_psa)
+The older PSK/PSA importer lets you bulk import PSA animations into blender 3.6 (version is due to the later versions of blender changed how armatures work which broke older importers). 
+The main reason behind why i suggest this version is due to it letting you bulk import all PSA at once.
+
+### [UE to Rigify](https://github.com/EpicGamesExt/BlenderTools/wiki/UE-to-Rigify-Home)
+This plugin is lets you convert the UE rig to a rigify rig so its far easier to use for adjusting animations
+
